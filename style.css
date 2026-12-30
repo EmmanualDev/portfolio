@@ -11,13 +11,16 @@
     --beige: #c5ad91;
     --line: #ded8cf;
     --hover: #92775b;
+
+    --font-main: 'Inter', sans-serif;
+    --font-heading: 'Lora', serif;
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-main);
 }
 
 html {
@@ -52,7 +55,7 @@ header {
 }
 
 header h1 {
-    font-family: 'Lora', serif;
+    font-family: var(--font-heading);
     font-size: clamp(2rem, 6vw, 3.8rem);
     font-weight: 400;
     letter-spacing: 7px;
@@ -144,7 +147,7 @@ section {
 }
 
 .section-heading h2 {
-    font-family: 'Lora', serif;
+    font-family: var(--font-heading);
     font-size: 27px;
     font-weight: 400;
     letter-spacing: 5px;
@@ -253,7 +256,7 @@ section {
 }
 
 .project-info h3 {
-    font-family: 'Lora', serif;
+    font-family: var(--font-heading);
     font-size: 21px;
     font-weight: 400;
     margin-bottom: 10px;
