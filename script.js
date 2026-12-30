@@ -47,7 +47,7 @@ window.addEventListener("scroll", () => {
 
 
 /* =========================
-   3. PROJECT DEMO VIDEOS
+   PROJECT DEMO VIDEOS
 ========================= */
 
 const projectCards = document.querySelectorAll(".project-card");
@@ -58,7 +58,6 @@ projectCards.forEach(card => {
     const thumbnail = card.querySelector(".project-thumbnail");
     const video = card.querySelector(".project-video");
 
-    // Check that the required elements exist
     if (!demoButton || !thumbnail || !video) {
         return;
     }
@@ -68,13 +67,10 @@ projectCards.forEach(card => {
         // Hide the thumbnail
         thumbnail.style.display = "none";
 
-        // Display the video
+        // Show the video
         video.hidden = false;
 
-        // Hide the Watch Demo button
-        demoButton.style.display = "none";
-
-        // Start playing the video
+        // Play the video
         video.play().catch(error => {
             console.error("Video playback failed:", error);
         });
