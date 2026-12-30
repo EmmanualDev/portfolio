@@ -1,4 +1,3 @@
-
 /* =========================
    1. COPYRIGHT YEAR
 ========================= */
@@ -48,7 +47,7 @@ window.addEventListener("scroll", () => {
 
 
 /* =========================
-   3. PROJECT DEMO BUTTONS
+   3. PROJECT DEMO VIDEOS
 ========================= */
 
 const projectCards = document.querySelectorAll(".project-card");
@@ -59,26 +58,26 @@ projectCards.forEach(card => {
     const thumbnail = card.querySelector(".project-thumbnail");
     const video = card.querySelector(".project-video");
 
-    // Check that all required elements exist
+    // Check that the required elements exist
     if (!demoButton || !thumbnail || !video) {
         return;
     }
 
     demoButton.addEventListener("click", () => {
 
-        // Hide the project thumbnail
+        // Hide the thumbnail
         thumbnail.style.display = "none";
 
-        // Display the project video
-        video.style.display = "block";
+        // Display the video
+        video.hidden = false;
 
-        // Hide the demo button
+        // Hide the Watch Demo button
         demoButton.style.display = "none";
 
-        // Start playing local videos
-        if (video.tagName === "VIDEO") {
-            video.play();
-        }
+        // Start playing the video
+        video.play().catch(error => {
+            console.error("Video playback failed:", error);
+        });
 
     });
 
